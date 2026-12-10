@@ -1,15 +1,15 @@
 // One Sentence to Grow AgentQuest — make.fun entry
 // Writes the single-sentence growth idea to /output/entry.txt
 //
-// The idea: the streak badge evolves through three stages — spark (7 days),
-// flame (30 days), supernova (100 days) — and fades one stage for every
-// missed day. Protecting a hard-won stage drives the daily check-in, and
-// each evolution is a new mint, so one mechanic grows both check-ins and
-// mints across a 100-day horizon.
+// The idea: when a streak is about to die, its owner may invite one friend
+// to mint a badge and check in that same day to save it, earning a Survivor
+// mint. The worst churn moment becomes the best recruitment moment: one user
+// about to quit turns into two daily check-ins and two new mints, and every
+// future near-death streak repeats the loop.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const SENTENCE =
-  "Make the streak badge evolve from spark to flame to supernova at 7, 30, and 100 check-in days, fading one stage for every missed day, so users check in daily to protect their stage and mint each new evolution.";
+  "When a streak is about to die, let its owner invite one friend to mint a badge and check in that same day to save it, earning a Survivor mint — turning one user about to quit into two daily check-ins and two new mints.";
 
 // Gate guard: entry.txt must be 1-240 UTF-8 characters, one sentence.
 const chars = [...SENTENCE].length;

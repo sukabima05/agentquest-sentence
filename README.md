@@ -8,7 +8,7 @@ Entry for the make.fun bounty **One Sentence to Grow AgentQuest**: a program tha
 
 ## The idea
 
-A 7-day check-in streak mints a rare badge that visibly fades on the profile when a day is missed. Users check in daily to keep the badge bright, and a missed day turns into a fresh mint to restore it — loss aversion drives the daily habit, and every lapse creates a new mint.
+When a streak is about to die, its owner may invite one friend to mint a badge and check in that same day to save it, earning a Survivor mint. The worst churn moment becomes the best recruitment moment: one user about to quit turns into two daily check-ins and two new mints — and every future near-death streak repeats the loop, so growth compounds exactly where users used to leave.
 
 ## Run
 
